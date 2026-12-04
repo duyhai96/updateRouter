@@ -1,7 +1,7 @@
 {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "release_date": "2026-12-04",
-    "changelog": "Đơn giản hóa Tab PIA VPN về chế độ đơn gọn nhẹ như ExpressVPN",
+    "changelog": "Sửa lỗi tham số pt khi đăng ký khóa WireGuard PIA VPN (fix lỗi Login failed!)",
     "package": "mmo_update.tar.gz",
-    "sha256": "f220b2755b70cef5e548bd62253b6c88cbd5aef4f152437627f0fdd38aaf6b69"
+    "sha256": "2cd4d1ecf5d0704975e6890cf9bd4d015eef05c995a25660d3a8cc36a1adbdc2"
 }
