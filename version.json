@@ -1,7 +1,7 @@
 {
-    "version": "1.5.9",
+    "version": "1.6.0",
     "release_date": "2026-12-04",
-    "changelog": "Tích hợp thêm Tab PIA VPN (WireGuard 50 Bang Mỹ & Toàn Cầu, Multi-SSID 3 Slots độc lập)",
+    "changelog": "Đơn giản hóa Tab PIA VPN về chế độ đơn gọn nhẹ như ExpressVPN",
     "package": "mmo_update.tar.gz",
-    "sha256": "83c27d4b9c59dffee03a4ac405de22bceac5dded3269231f01d38587441245ec"
+    "sha256": "f220b2755b70cef5e548bd62253b6c88cbd5aef4f152437627f0fdd38aaf6b69"
 }
