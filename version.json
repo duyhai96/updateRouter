@@ -1,7 +1,7 @@
 {
-    "version": "1.6.3",
+    "version": "1.6.4",
     "release_date": "2026-12-04",
-    "changelog": "Cập nhật hiển thị đầy đủ 113+ quốc gia toàn cầu & 50 Bang Mỹ trên Tab PIA VPN",
+    "changelog": "Rút gọn tiêu đề Tab PIA VPN",
     "package": "mmo_update.tar.gz",
-    "sha256": "0d07cbf965b1b9a1d88a845574944e8a86efec34cf4b5a6548e678c7842343c1"
+    "sha256": "a4a48bf12c6a13cdb3f7c1e651c2da2e1a4ffe4bfbaaafa6934aa19b987adfdc"
 }
