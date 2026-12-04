@@ -1,7 +1,7 @@
 {
-    "version": "1.5.8",
-    "release_date": "2026-11-24",
-    "changelog": "Giữ nguyên chuỗi định dạng proxy trong ô nhập text ngay khi bấm Lưu và khi tải lại trang",
+    "version": "1.5.9",
+    "release_date": "2026-12-04",
+    "changelog": "Tích hợp thêm Tab PIA VPN (WireGuard 50 Bang Mỹ & Toàn Cầu, Multi-SSID 3 Slots độc lập)",
     "package": "mmo_update.tar.gz",
-    "sha256": "c4865f32e079c14317aac387faf75c387670a716d5331aec768c464c899a3169"
+    "sha256": "83c27d4b9c59dffee03a4ac405de22bceac5dded3269231f01d38587441245ec"
 }
