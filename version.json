@@ -1,7 +1,7 @@
 {
-    "version": "1.6.1",
+    "version": "1.6.2",
     "release_date": "2026-12-04",
-    "changelog": "Sửa lỗi tham số pt khi đăng ký khóa WireGuard PIA VPN (fix lỗi Login failed!)",
+    "changelog": "Sửa lỗi mất mạng/xoay tròn và chống lộ IP Hà Nội khi phát Wi-Fi PIA VPN & NordVPN (bổ sung NAT Masquerade & Forward bền vững trong mmo-core và DNS qua tunnel)",
     "package": "mmo_update.tar.gz",
-    "sha256": "2cd4d1ecf5d0704975e6890cf9bd4d015eef05c995a25660d3a8cc36a1adbdc2"
+    "sha256": "81427a50cc1fc42073686185f74b44afa6bfa1ec6897f5e49c913b4563e94272"
 }
