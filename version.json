@@ -1,7 +1,7 @@
 {
-    "version": "1.6.2",
+    "version": "1.6.3",
     "release_date": "2026-12-04",
-    "changelog": "Sửa lỗi mất mạng/xoay tròn và chống lộ IP Hà Nội khi phát Wi-Fi PIA VPN & NordVPN (bổ sung NAT Masquerade & Forward bền vững trong mmo-core và DNS qua tunnel)",
+    "changelog": "Cập nhật hiển thị đầy đủ 113+ quốc gia toàn cầu & 50 Bang Mỹ trên Tab PIA VPN",
     "package": "mmo_update.tar.gz",
-    "sha256": "81427a50cc1fc42073686185f74b44afa6bfa1ec6897f5e49c913b4563e94272"
+    "sha256": "0d07cbf965b1b9a1d88a845574944e8a86efec34cf4b5a6548e678c7842343c1"
 }
