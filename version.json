@@ -1,7 +1,7 @@
 {
-    "version": "1.6.5",
+    "version": "1.6.6",
     "release_date": "2026-12-08",
-    "changelog": "Sửa triệt để lỗi xung đột ghi đè nftables khi lưu proxy thủ công (atomic lock mmo-core & skip_apply)",
+    "changelog": "Sửa triệt để lỗi DNS_PROBE_FINISHED_BAD_CONFIG trên trình duyệt sau khi cập nhật (chuyển DNS sing-box sang UDP ổn định, cấp DNS dự phòng cho LAN DHCP và đảm bảo dnsmasq tự động khởi động lại)",
     "package": "mmo_update.tar.gz",
-    "sha256": "e1b3549a5e001a6221ee37f293cf620a5c6b17b78c5eca6211fa8a7908939f85"
+    "sha256": "beaac518bafec5508017dc9227de9fc5501a40d316ea1f6170b838cb9a19471e"
 }
