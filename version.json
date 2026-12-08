@@ -1,7 +1,7 @@
 {
-    "version": "1.6.4",
-    "release_date": "2026-12-04",
-    "changelog": "Rút gọn tiêu đề Tab PIA VPN",
+    "version": "1.6.5",
+    "release_date": "2026-12-08",
+    "changelog": "Sửa triệt để lỗi xung đột ghi đè nftables khi lưu proxy thủ công (atomic lock mmo-core & skip_apply)",
     "package": "mmo_update.tar.gz",
-    "sha256": "a4a48bf12c6a13cdb3f7c1e651c2da2e1a4ffe4bfbaaafa6934aa19b987adfdc"
+    "sha256": "e1b3549a5e001a6221ee37f293cf620a5c6b17b78c5eca6211fa8a7908939f85"
 }
