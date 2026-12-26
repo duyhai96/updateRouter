@@ -1,7 +1,7 @@
 {
-    "version": "1.6.9",
+    "version": "1.7.0",
     "release_date": "2026-12-26",
-    "changelog": "Tích hợp Tab Traffic Live siêu nhẹ (chỉ đọc trực tiếp nhân Linux khi mở tab, không lưu lịch sử)",
+    "changelog": "Hiển thị trực tiếp Link / Tên miền (Domain) mà từng thiết bị đang chạy qua trên Tab Traffic Live (siêu nhẹ, chỉ đọc RAM khi mở tab)",
     "package": "mmo_update.tar.gz",
-    "sha256": "c1006c5f46e5090b0645e83de8e6af4f31602ca8a98a34fe48de5fc335528a75"
+    "sha256": "3ea98ed0db20ee0e6e1e4f883619a0311ac91a1bbdf89e9309a807b27604f06e"
 }
