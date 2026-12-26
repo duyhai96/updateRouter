@@ -1,7 +1,7 @@
 {
-    "version": "1.6.8",
+    "version": "1.6.9",
     "release_date": "2026-12-26",
-    "changelog": "Sửa lỗi bấm nút sửa tên thiết bị bị trễ (hiển thị ô nhập tức thì 0ms)",
+    "changelog": "Tích hợp Tab Traffic Live siêu nhẹ (chỉ đọc trực tiếp nhân Linux khi mở tab, không lưu lịch sử)",
     "package": "mmo_update.tar.gz",
-    "sha256": "51c0da4cbe7e7c0b35e0b811c054766caf99ddf4380547d3293d626a0e17e257"
+    "sha256": "c1006c5f46e5090b0645e83de8e6af4f31602ca8a98a34fe48de5fc335528a75"
 }
