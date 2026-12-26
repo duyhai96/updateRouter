@@ -1,7 +1,7 @@
 {
-    "version": "1.6.7",
+    "version": "1.6.8",
     "release_date": "2026-12-26",
-    "changelog": "Sửa triệt để chức năng đổi tên thiết bị (tự phục hồi file device_names.json khi bị lỗi định dạng, xóa cache 3s ngay khi lưu và hỗ trợ Enter/Escape)",
+    "changelog": "Sửa lỗi bấm nút sửa tên thiết bị bị trễ (hiển thị ô nhập tức thì 0ms)",
     "package": "mmo_update.tar.gz",
-    "sha256": "bb8571b590a6a178c5ca2cd950a183b9d931eeec6081a1ba758ba4f463989428"
+    "sha256": "51c0da4cbe7e7c0b35e0b811c054766caf99ddf4380547d3293d626a0e17e257"
 }
