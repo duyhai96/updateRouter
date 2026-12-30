@@ -1,7 +1,7 @@
 {
-    "version": "1.7.0",
-    "release_date": "2026-12-26",
-    "changelog": "Hiển thị trực tiếp Link / Tên miền (Domain) mà từng thiết bị đang chạy qua trên Tab Traffic Live (siêu nhẹ, chỉ đọc RAM khi mở tab)",
+    "version": "1.7.1",
+    "release_date": "2026-12-30",
+    "changelog": "Tối ưu fast-assign cập nhật rule TPROXY tức thì khi đổi IP/Wi-Fi và bật sing-box independent_cache giảm độ trễ DNS",
     "package": "mmo_update.tar.gz",
-    "sha256": "3ea98ed0db20ee0e6e1e4f883619a0311ac91a1bbdf89e9309a807b27604f06e"
+    "sha256": "eda7081160c286bcba19203bc6de3137ae3f0f8cab360dfad9a0de16158b9aed"
 }
